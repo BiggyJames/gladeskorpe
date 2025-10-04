@@ -1,0 +1,90 @@
+
+
+/* PAGE TOPPER */
+.pagetopper{
+    width: 100vw;
+    height: 430px;
+    background-image: url("/img/headerImg.png");
+    background-size: 100%;
+    background-color: rgb(164, 164, 164);
+    background-blend-mode: overlay;
+}
+
+.toppercontent{
+    width: 100vw;
+    height: 430px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.toppertext{
+    font-family: "Just Another Hand", cursive;
+    color: white;
+}
+
+.toppertext1{
+    font-family: "Just Another Hand", cursive;
+    font-size: 35px;
+    color: white;
+}
+
+.toppertext2{
+    font-family: "Just Another Hand", cursive;
+    font-size: 25px;
+    color: white;
+}
+/* END OF PAGE TOPPER */
+
+/* INFO SECTION */
+.infosection{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+    margin-top: 30px;
+}
+
+.header{
+    font-family: "Just Another Hand", cursive;
+    font-size: 40px;
+    letter-spacing: 1px;
+}
+
+.text{
+    text-align: center;
+    font-size: 20px;
+    margin-top: 30px;
+}
+/* END OF INFO SECTION */
+
+/* PERSONALE SECTION */
+.personalecontainer{
+    display: grid;
+    grid-template-columns: auto auto;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    width: 100vw;
+    padding-bottom: 30px;
+}
+
+.employeecard{
+    width: 150px;
+}
+
+.employeeimg{
+    width: 150px;
+}
+
+.employeename{
+    font-family: "Just Another Hand", cursive;
+    font-size: 30px;
+    text-align: center;
+}
+
+.position{
+    text-align: center;
+}
+/* END OF PERSONALE SECTION */

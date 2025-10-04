@@ -1,0 +1,31 @@
+
+
+.footer{
+    background-color: #4A4A4A;
+    padding: 20px;
+}
+
+.top{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo{
+    width: 30vw;
+}
+
+.bottom{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    width: 100%;
+    margin-top: 30px;
+}
+
+.info{
+    font-family: "Just Another Hand", cursive;
+    color: white;
+}

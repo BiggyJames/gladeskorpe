@@ -1,0 +1,137 @@
+@import url("https://fonts.googleapis.com/css2?family=Just+Another+Hand&display=swap");
+
+.home{}
+
+/* PAGE TOPPER */
+.pagetopper{
+    width: 100vw;
+    height: 430px;
+    background-image: url("/img/headerImg.png");
+    background-size: 100%;
+    background-color: rgb(164, 164, 164);
+    background-blend-mode: overlay;
+}
+
+.toppercontent{
+    width: 100vw;
+    height: 430px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.toppertext{
+    font-family: "Just Another Hand", cursive;
+    color: white;
+}
+
+.toppertext1{
+    font-family: "Just Another Hand", cursive;
+    font-size: 35px;
+    color: white;
+}
+
+.toppertext2{
+    font-family: "Just Another Hand", cursive;
+    font-size: 25px;
+    color: white;
+}
+/* END OF PAGE TOPPER */
+
+/* WELCOME SECTION */
+.welcomesection{
+    padding: 25px;
+}
+
+.wheader{
+    font-family: "Just Another Hand", cursive;
+    font-size: 40px;
+    font-weight: 500;
+    text-align: center;
+    letter-spacing: 1px;
+    padding: 15px;
+}
+
+.wtext{
+    text-align: center;
+    font-size: 18px;
+}
+/* END OF WELCOME SECTION */
+
+/* CATEGORY CSS */
+.categorybar{
+    display: flex;
+    flex-direction: row;
+    width: 100vw;
+    padding: 10px;
+    background-color: #F6F0EE;
+}
+
+.categorybtn{
+    width: 100%;
+    background: none;
+    border: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.categoryimage{
+    width: 100%;
+    opacity: 50%;
+}
+
+.categoryname{
+    position: absolute;
+    opacity: 100%;
+    z-index: 1000;
+    color: white;
+    font-family: "Just Another Hand", cursive;
+    font-size: 50px;
+    font-weight: 500;
+    -webkit-text-stroke: 1px black;
+    width: 100px;
+}
+
+.categoryname.active{
+    color: rgb(255, 224, 114);
+}
+
+.categoryheader{
+    text-align: center;
+    padding: 10px;
+    font-family: "Just Another Hand", cursive;
+    font-size: 40px;
+    margin-top: 20px;
+}
+
+.dishcontainer{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    width: 100vw;
+    padding-bottom: 20px;
+}
+
+.dishimg{
+    width: 100%;
+}
+
+.dishcard{
+    width: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.dishname{
+    position: absolute;
+    font-family: "Just Another Hand", cursive;
+    font-size: 35px;
+    font-weight: 500;
+    -webkit-text-stroke: 1px black;
+    color: white;
+}

@@ -1,0 +1,58 @@
+/* PAGE TOPPER */
+.pagetopper{
+    width: 100vw;
+    height: 430px;
+    background-image: url("/img/headerImg.png");
+    background-size: 100%;
+    background-color: rgb(164, 164, 164);
+    background-blend-mode: overlay;
+}
+
+.toppercontent{
+    width: 100vw;
+    height: 430px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.toppertext{
+    font-family: "Just Another Hand", cursive;
+    color: white;
+}
+
+.toppertext1{
+    font-family: "Just Another Hand", cursive;
+    font-size: 35px;
+    color: white;
+}
+
+.toppertext2{
+    font-family: "Just Another Hand", cursive;
+    font-size: 25px;
+    color: white;
+}
+/* END OF PAGE TOPPER */
+
+/* DISH CONTAINER */
+.dishcontainer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    margin-top: 50px;
+}
+
+.dishcard{
+    background-color: #F6F0EE;
+    padding: 40px;
+    width: 80vw;
+    box-shadow: 0px 5px 10px #b7b0ae;
+}
+
+.removebtn{
+    
+}
+/* END OF DISH CONTAINER */
